@@ -1,0 +1,2 @@
+# politique-confidentialit-
+consol google 
